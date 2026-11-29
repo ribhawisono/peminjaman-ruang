@@ -20,24 +20,28 @@
    <li>Status Pengajuan</li>
   </ul>
   <h2>Form Pengajuan Peminjaman</h2>
-  <form>
+  <form id="form-peminjaman">
    <label>Nama Mahasiswa</label>
-   <input type="text" placeholder="Masukkan nama">
+   <input type="text" id="nama-mahasiswa" placeholder="Masukkan nama">
    <br><br>
    <label>Nama Ruang</label>
-   <select>
-    <option>Ruang 101</option>
-    <option>Ruang 202</option>
-    <option>Laboratorium 1</option>
+   <select id="nama-ruang">
+    <option value="Ruang 101">Ruang 101</option>
+    <option value="Ruang 202">Ruang 202</option>
+    <option value="Laboratorium 1">Laboratorium 1</option>
    </select>
    <br><br>
    <label>Tanggal Peminjaman</label>
-   <input type="date">
+   <input type="date" id="tanggal-peminjaman">
    <br><br>
-   <button type="button">Ajukan Peminjaman</button>
+   <button type="button" id="btn-ajukan">Ajukan Peminjaman</button>
   </form>
+
+  <h2>Status Pengajuan</h2>
+  <div id="status-pengajuan"></div>
  </div>
 
  <script src="login.js"></script>
+ <script src="booking.js"></script>
 </body>
 </html>
