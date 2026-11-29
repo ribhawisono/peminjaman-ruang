@@ -1,52 +1,72 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Peminjaman Ruang Kampus</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peminjaman Ruang Kampus</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <h1>Sistem Peminjaman Ruang Kampus</h1>
- <p>Selamat datang di aplikasi peminjaman ruang.</p>
+  <div class="container">
+    <header class="app-header">
+      <h1>Sistem Peminjaman Ruang Kampus</h1>
+      <p>Selamat datang di aplikasi peminjaman ruang.</p>
+    </header>
 
- <div id="notif-area"></div>
- <div id="login-box"></div>
+    <div id="notif-area"></div>
+    <div id="login-box" class="card"></div>
 
- <div id="konten-utama" style="display: none;">
-  <h2>Menu</h2>
-  <ul>
-   <li>Daftar Ruang</li>
-   <li>Pengajuan Peminjaman</li>
-   <li>Status Pengajuan</li>
-  </ul>
-  <h2>Form Pengajuan Peminjaman</h2>
-  <form id="form-peminjaman">
-   <label>Nama Mahasiswa</label>
-   <input type="text" id="nama-mahasiswa" placeholder="Masukkan nama">
-   <br><br>
-   <label>Nama Ruang</label>
-   <select id="nama-ruang">
-    <option value="Ruang 101">Ruang 101</option>
-    <option value="Ruang 202">Ruang 202</option>
-    <option value="Laboratorium 1">Laboratorium 1</option>
-   </select>
-   <br><br>
-   <label>Tanggal Peminjaman</label>
-   <input type="date" id="tanggal-peminjaman">
-   <br><br>
-   <button type="button" id="btn-ajukan">Ajukan Peminjaman</button>
-  </form>
+    <div id="konten-utama" style="display: none;">
+      <nav class="card menu-card">
+        <h2>Menu</h2>
+        <ul class="menu-list">
+          <li><a href="#form-section">Daftar Ruang</a></li>
+          <li><a href="#form-section">Pengajuan Peminjaman</a></li>
+          <li><a href="#status-section">Status Pengajuan</a></li>
+        </ul>
+      </nav>
 
-  <h2>Status Pengajuan</h2>
-  <div id="status-pengajuan"></div>
+      <section id="form-section" class="card">
+        <h2>Form Pengajuan Peminjaman</h2>
+        <form id="form-peminjaman">
+          <div class="form-group">
+            <label for="nama-mahasiswa">Nama Mahasiswa</label>
+            <input type="text" id="nama-mahasiswa" placeholder="Masukkan nama">
+          </div>
 
-  <h2>Riwayat Notifikasi</h2>
-  <ul id="log-notifikasi"></ul>
- </div>
+          <div class="form-group">
+            <label for="nama-ruang">Nama Ruang</label>
+            <select id="nama-ruang">
+              <option value="Ruang 101">Ruang 101</option>
+              <option value="Ruang 202">Ruang 202</option>
+              <option value="Laboratorium 1">Laboratorium 1</option>
+            </select>
+          </div>
 
- <script src="notification.js"></script>
- <script src="validation.js"></script>
- <script src="login.js"></script>
- <script src="booking.js"></script>
+          <div class="form-group">
+            <label for="tanggal-peminjaman">Tanggal Peminjaman</label>
+            <input type="date" id="tanggal-peminjaman">
+          </div>
+
+          <button type="button" id="btn-ajukan">Ajukan Peminjaman</button>
+        </form>
+      </section>
+
+      <section id="status-section" class="card">
+        <h2>Status Pengajuan</h2>
+        <div id="status-pengajuan"></div>
+      </section>
+
+      <section class="card">
+        <h2>Riwayat Notifikasi</h2>
+        <ul id="log-notifikasi"></ul>
+      </section>
+    </div>
+  </div>
+
+  <script src="notification.js"></script>
+  <script src="validation.js"></script>
+  <script src="login.js"></script>
+  <script src="booking.js"></script>
 </body>
 </html>
