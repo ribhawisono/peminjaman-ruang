@@ -1,0 +1,208 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+  padding: 24px 16px;
+}
+
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  font-size: 26px;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.app-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #0f172a;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.menu-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.menu-list li a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.menu-list li a:hover {
+  background-color: #dbeafe;
+}
+
+#login-box br {
+  display: none;
+}
+
+#login-box hr {
+  display: none;
+}
+
+#login-box p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+  margin-top: 10px;
+}
+
+.form-group label {
+  margin-top: 0;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #0f172a;
+  background-color: #ffffff;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+#login-box p button,
+#status-pengajuan button {
+  background-color: #dc2626;
+  padding: 6px 12px;
+  font-size: 13px;
+  margin-top: 0;
+}
+
+#login-box p button:hover,
+#status-pengajuan button:hover {
+  background-color: #b91c1c;
+}
+
+#status-pengajuan {
+  overflow-x: auto;
+}
+
+#status-pengajuan table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  border: none;
+}
+
+#status-pengajuan th,
+#status-pengajuan td {
+  padding: 10px 12px;
+  text-align: left;
+  border: 1px solid #e2e8f0;
+}
+
+#status-pengajuan th {
+  background-color: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+}
+
+#status-pengajuan tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+#notif-area div {
+  border-radius: 8px !important;
+  font-size: 14px;
+}
+
+#log-notifikasi {
+  list-style: none;
+  max-height: 180px;
+  overflow-y: auto;
+  font-size: 13px;
+  color: #475569;
+}
+
+#log-notifikasi li {
+  padding: 8px 10px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+#log-notifikasi li:last-child {
+  border-bottom: none;
+}
